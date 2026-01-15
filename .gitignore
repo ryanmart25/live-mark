@@ -1,0 +1,12 @@
+*.json
+*.kml
+
+
+/bin/
+/dist/
+/build/
+*.exe
+*.exe.~
+
+*.tmp
+*.log
